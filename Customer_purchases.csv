@@ -1,0 +1,11 @@
+customer_id,age,gender,product_category,purchase_amount,payment_method
+C001,22,Male,Electronics,45000,Credit Card
+C002,25,Female,Clothing,2500,UPI
+C003,30,Male,Grocery,1800,Cash
+C004,28,Female,Electronics,52000,Credit Card
+C005,35,Male,Furniture,30000,Debit Card
+C006,40,Female,Grocery,2200,UPI
+C007,23,Male,Clothing,3200,Cash
+C008,29,Female,Furniture,28000,Debit Card
+C009,34,Male,Electronics,48000,Credit Card
+C010,26,Female,Clothing,2700,UPI
